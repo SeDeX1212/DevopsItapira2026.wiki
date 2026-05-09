@@ -1,4 +1,4 @@
-# 3. Bases e Strings de Busca
+# Bases e Strings de Busca
 
 ---
 
