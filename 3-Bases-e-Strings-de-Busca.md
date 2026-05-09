@@ -66,11 +66,3 @@ AND Fulltext:("complexity" OR "algorithm")
 | IEEE | 67 | - |
 
 ---
-
-## Artigo de Exemplo Encontrado
-
-| Título | Base | Data |
-|:---|:---|:---|
-| [Formigas em Grafo](https://sol.sbc.org.br/index.php/ercemapi/article/view/17908/17742) | Google Acadêmico | 14/09/2021 |
-
----
