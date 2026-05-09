@@ -1,7 +1,5 @@
 # Lacunas de Pesquisa
 
-> **← [5. Questões de Qualidade](./5-Questoes-de-Qualidade)** | **[7. Resultados Obtidos →](./7-Resultados-Obtidos)**
-
 ---
 
 ## Principais Lacunas Identificadas
