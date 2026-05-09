@@ -1,7 +1,5 @@
 # Termos e Sinônimos
 
-> **← [1. Introdução e Contexto](./1-Introducao-e-Contexto)** | **[3. Bases e Strings de Busca →](./3-Bases-e-Strings-de-Busca)**
-
 ---
 
 ## Tabelas de Termos
