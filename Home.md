@@ -4,11 +4,11 @@
 
 ---
 
-## 📋 Visão Geral
+## Visão Geral
 
 Esta wiki documenta o protocolo completo de uma Revisão Sistemática de Literatura (RSL) sobre **Busca em Largura (BFS)** e **Busca em Profundidade (DFS)**.
 
-## 🧭 Navegação Rápida
+## Navegação Rápida
 
 | Página | Conteúdo |
 |:---|:---|
@@ -21,7 +21,7 @@ Esta wiki documenta o protocolo completo de uma Revisão Sistemática de Literat
 | [7. Resultados Obtidos](./7-Resultados-Obtidos) | Resultados das buscas e artigos encontrados |
 | [8. Referências e Artigos](./8-Referencias-e-Artigos) | Lista de artigos incluídos na revisão |
 
-## 🎯 Objetivo
+## Objetivo
 
 Mapear a literatura existente sobre BFS e DFS para identificar:
 - Como são aplicados na prática
@@ -29,7 +29,7 @@ Mapear a literatura existente sobre BFS e DFS para identificar:
 - Como são ensinados
 - Quais lacunas de pesquisa existem
 
-## ⚡ Resumo dos Algoritmos
+## Resumo dos Algoritmos
 
 | BFS (Busca em Largura) | DFS (Busca em Profundidade) |
 |:---|:---|
