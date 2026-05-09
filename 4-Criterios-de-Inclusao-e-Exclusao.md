@@ -1,6 +1,4 @@
-# 4. Critérios de Inclusão e Exclusão
-
-> **← [3. Bases e Strings de Busca](./3-Bases-e-Strings-de-Busca)** | **[5. Questões de Qualidade →](./5-Questoes-de-Qualidade)**
+# Critérios de Inclusão e Exclusão
 
 ---
 
