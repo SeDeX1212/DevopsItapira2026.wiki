@@ -12,14 +12,14 @@ Esta wiki documenta o protocolo completo de uma Revisão Sistemática de Literat
 
 | Página | Conteúdo |
 |:---|:---|
-| [1. Introdução e Contexto](./Introducao-e-Contexto) | Explicação didática dos algoritmos e motivação da pesquisa |
-| [2. Termos e Sinônimos](./Termos-e-Sinonimos) | Tabela completa de termos usados nas buscas |
-| [3. Bases e Strings de Busca](./Bases-e-Strings-de-Busca) | Bases utilizadas e scripts de busca prontos |
-| [4. Critérios de Inclusão e Exclusão](./Criterios-de-Inclusao-e-Exclusao) | Regras para selecionar e descartar artigos |
-| [5. Questões de Qualidade](./Questoes-de-Qualidade) | Como avaliar a qualidade dos artigos selecionados |
-| [6. Lacunas de Pesquisa](./Lacunas-de-Pesquisa) | O que falta ser estudado na área |
-| [7. Resultados Obtidos](./Resultados-Obtidos) | Resultados das buscas e artigos encontrados |
-| [8. Referências e Artigos](./Referencias-e-Artigos) | Lista de artigos incluídos na revisão |
+| [1. Introdução e Contexto](./1-Introducao-e-Contexto) | Explicação didática dos algoritmos e motivação da pesquisa |
+| [2. Termos e Sinônimos](./2-Termos-e-Sinonimos) | Tabela completa de termos usados nas buscas |
+| [3. Bases e Strings de Busca](./3-Bases-e-Strings-de-Busca) | Bases utilizadas e scripts de busca prontos |
+| [4. Critérios de Inclusão e Exclusão](./4-Criterios-de-Inclusao-e-Exclusao) | Regras para selecionar e descartar artigos |
+| [5. Questões de Qualidade](./5-Questoes-de-Qualidade) | Como avaliar a qualidade dos artigos selecionados |
+| [6. Lacunas de Pesquisa](./6-Lacunas-de-Pesquisa) | O que falta ser estudado na área |
+| [7. Resultados Obtidos](./7-Resultados-Obtidos) | Resultados das buscas e artigos encontrados |
+| [8. Referências e Artigos](./8-Referencias-e-Artigos) | Lista de artigos incluídos na revisão |
 
 ## Objetivo
 
