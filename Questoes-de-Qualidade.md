@@ -1,7 +1,5 @@
 # 5. Questões de Qualidade
 
-> **← [4. Critérios de Inclusão e Exclusão](./4-Criterios-de-Inclusao-e-Exclusao)** | **[6. Lacunas de Pesquisa →](./6-Lacunas-de-Pesquisa)**
-
 ---
 
 ## Questões Gerais de Qualidade
