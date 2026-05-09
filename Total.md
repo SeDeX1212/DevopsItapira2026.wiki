@@ -144,7 +144,7 @@ Todo mundo compara BFS e DFS em CPU tradicional, mas ninguém testou seriamente 
 - 6 pontos: Alta qualidade
 - 3-4,5 pontos: Média qualidade
 - Abaixo de 3 pontos: Baixa qualidade (considerar exclusão)
-### 5 Questões Específicas para Esta Revisão
+### Questões Específicas para Esta Revisão
 
 |Código|Questão Específica|
 |---|---|
