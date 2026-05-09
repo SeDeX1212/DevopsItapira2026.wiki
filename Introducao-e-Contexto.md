@@ -1,7 +1,5 @@
 # 1. Introdução e Contexto
 
-> **← [Home](./Home)** | **[2. Termos e Sinônimos →](./2-Termos-e-Sinonimos)**
-
 ---
 
 ## O que são BFS e DFS?
