@@ -1,4 +1,4 @@
-# 1. Introdução e Contexto
+# Introdução e Contexto
 
 ---
 
