@@ -48,5 +48,3 @@ Estas tabelas foram usadas para construir as strings de busca, garantindo que ne
 | **Otimização** | Melhoria, aprimoramento, versão otimizada | Optimization, improvement, enhanced version |
 
 ---
-
-> **Próximo →** [3. Bases e Strings de Busca](./3-Bases-e-Strings-de-Busca)
