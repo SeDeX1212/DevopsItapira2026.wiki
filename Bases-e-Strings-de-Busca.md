@@ -1,7 +1,5 @@
 # 3. Bases e Strings de Busca
 
-> **← [2. Termos e Sinônimos](./2-Termos-e-Sinonimos)** | **[4. Critérios de Inclusão e Exclusão →](./4-Criterios-de-Inclusao-e-Exclusao)**
-
 ---
 
 ## Bases de Dados Utilizadas
