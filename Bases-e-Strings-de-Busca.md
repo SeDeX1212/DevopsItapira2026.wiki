@@ -76,5 +76,3 @@ AND Fulltext:("complexity" OR "algorithm")
 | [Formigas em Grafo](https://sol.sbc.org.br/index.php/ercemapi/article/view/17908/17742) | Google Acadêmico | 14/09/2021 |
 
 ---
-
-> **Próximo →** [4. Critérios de Inclusão e Exclusão](./4-Criterios-de-Inclusao-e-Exclusao)
