@@ -10,6 +10,7 @@ Busca em Profundidade | DFS, busca em profundidade, busca por profundidade, trav
 <!--EndFragment-->
 </body>
 </html>
+
 ### Algoritmos de Busca
 
 | Termo Principal       | Sinônimos em Português                                                                                      | Sinônimos em Inglês                                                              |
