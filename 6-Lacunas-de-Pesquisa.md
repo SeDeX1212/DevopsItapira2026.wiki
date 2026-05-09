@@ -82,5 +82,3 @@ Com base na revisão da literatura, estas são as oportunidades de pesquisa aind
 | **L-04** | Performance/Tech | Alta | Alto em HPC |
 
 ---
-
-> **Próximo →** [7. Resultados Obtidos](./7-Resultados-Obtidos)
