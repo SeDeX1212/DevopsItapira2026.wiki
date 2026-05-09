@@ -29,6 +29,7 @@
 Use este modelo para fichar cada artigo:
 
 ```markdown
+
 ### Ficha de Leitura
 
 **Título:**
