@@ -32,14 +32,6 @@ AND
 AND
 ("comparison" OR "performance" OR "application" OR "teaching" OR "explanation")
 
-#### Resultados
-
-| Base | Resultados | Tempo |
-|:---|:---|:---|
-| Google Acadêmico | 4.260 | 0,14s |
-| ACM | 11.728 | - |
-| IEEE | 1.897 | - |
-
 ---
 
 ### String 2: Restritiva (Alta Precisão)
@@ -59,10 +51,5 @@ AND Abstract:("comparison" OR "comparative" OR "performance")
 AND Fulltext:("graph" OR "tree")
 AND Fulltext:("complexity" OR "algorithm")
 
-| Base | Resultados | Tempo |
-|:---|:---|:---|
-| Google Acadêmico | 2 | 0,07s |
-| ACM | 31 | - |
-| IEEE | 67 | - |
 
 ---
