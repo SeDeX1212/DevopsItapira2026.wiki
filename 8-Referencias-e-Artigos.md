@@ -53,7 +53,15 @@ Use este modelo para fichar cada artigo:
 
 **Principais resultados:**
 
-**Pontos fortes:** ```
+**Pontos fortes:** 
+
+**Pontos fracos:**
+
+**Avaliação de Qualidade (QQ-01 a QQ-06):** ___/6
+
+**Contribuição para a revisão:**
+
+```
 
 # Segue a Avaliação final de cada Artigo
 
@@ -69,9 +77,3 @@ Use este modelo para fichar cada artigo:
 | 8 | Formigas em Grafo: Jogo Educacional para BFS e DFS (2021) | BFS + DFS | Educacional / Aplicação prática | Potencial de Aprendizado PAJED (92/100) | 4,0 (Média) |
 | 9 | DiggerBees: DFS com Hierarchical Block-Level Stealing em GPU (2026) | DFS | Comparação experimental | MTEPS, speedup (1,37x a 1841x), escalabilidade, cutoff sensitivity | 6,0 (Alta) |
 | 10 | Massively Parallel BFS Using a Tree-Structured Memory Model (2012) | BFS | Comparação experimental (simulação) | TEPS (12M máx), utilização (61%), tarefas, chunks | 3,5 (Média) |
-
-**Pontos fracos:**
-
-**Avaliação de Qualidade (QQ-01 a QQ-06):** ___/6
-
-**Contribuição para a revisão:**
