@@ -92,3 +92,8 @@ Use este modelo para fichar cada artigo:
 | 8 | Formigas em Grafo: Um Jogo Educacional para Apoio ao Ensino e Aprendizagem dos Algoritmos de Busca em Largura e Busca em Profundidade (2021) | IFCE (Instituto Federal do Ceará) - repositório público mencionado no artigo |
 | 9 | DiggerBees: Depth First Search Leveraging Hierarchical Block-Level Stealing on GPUs (2026) | PPoPP '26 - DOI: 10.1145/3774934.3786457 / Zenodo artifact: 10.5281/zenodo.18072817 |
 | 10 | Massively Parallel Breadth First Search Using a Tree-Structured Memory Model (2012) | PMAM 2012 (workshop em conjunto com PPoPP) - DOI: 10.1145/2141702.2141715 |
+
+
+## Link Issue com todas as analises detalhadas
+
+https://github.com/SeDeX1212/DevopsItapira2026/issues/1
