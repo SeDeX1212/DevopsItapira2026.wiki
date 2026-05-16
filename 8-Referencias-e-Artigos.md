@@ -1,7 +1,5 @@
 # Referências e Artigos
 
----
-
 ## Links Úteis
 
 | Recurso | Link |
