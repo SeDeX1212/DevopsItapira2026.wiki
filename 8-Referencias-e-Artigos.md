@@ -4,8 +4,6 @@
 
 ## Artigos Incluídos na Revisão
 
----
-
 ## Links Úteis
 
 | Recurso | Link |
