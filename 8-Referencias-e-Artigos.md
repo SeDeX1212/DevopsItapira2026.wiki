@@ -4,14 +4,6 @@
 
 ## Artigos Incluídos na Revisão
 
-### Artigos Encontrados
-
-| # | Título | Base | Ano | Link |
-|:---|:---|:---|:---|:---|
-| 1 | Formigas em Grafo | Google Acadêmico | 2021 | [Acessar](https://sol.sbc.org.br/index.php/ercemapi/article/view/17908/17742) |
-| 2 | *(em processo de seleção)* | - | - | - |
-| 3 | *(em processo de seleção)* | - | - | - |
-
 ---
 
 ## Links Úteis
