@@ -20,6 +20,8 @@ Esta wiki documenta o protocolo completo de uma Revisão Sistemática de Literat
 | [6. Lacunas de Pesquisa](./6-Lacunas-de-Pesquisa) | O que falta ser estudado na área |
 | [7. Resultados Obtidos](./7-Resultados-Obtidos) | Resultados das buscas e artigos encontrados |
 | [8. Referências e Artigos](./8-Referencias-e-Artigos) | Lista de artigos incluídos na revisão |
+| [9. Casos de Teste](./9-Casos-de-Teste) | Casos de Testes |
+
 
 ## Objetivo
 
