@@ -6,7 +6,7 @@
 |---------|---------|
 | Sistema | Simulador de Pathfinding |
 | Versão | v1.0 |
-| Plataforma | Web |
+| Plataforma | Unity |
 | Algoritmos | BFS (Breadth-First Search) e DFS (Depth-First Search) |
 | Objetivo | Encontrar um caminho entre o ponto inicial e o destino em um mapa utilizando algoritmos de busca |
 
@@ -20,8 +20,8 @@
 |---------|---------|
 | Código do Teste | CT-001 |
 | Nome do Teste | Validar Busca em Largura (BFS) |
-| Responsável | Paulo Henrique |
-| Data do Teste | 30/05/2026 |
+| Responsável | Acyr |
+| Data do Teste | 29/05/2026 |
 | Versão do Sistema | v1.0 |
 | Módulo/Tela | Tela Principal |
 | Tipo de Teste | Funcional |
@@ -61,8 +61,8 @@
 |---------|---------|
 | Código do Teste | CT-002 |
 | Nome do Teste | Validar Busca em Profundidade (DFS) |
-| Responsável | Paulo Henrique |
-| Data do Teste | 30/05/2026 |
+| Responsável | Acyr |
+| Data do Teste | 29/05/2026 |
 | Versão do Sistema | v1.0 |
 | Módulo/Tela | Tela Principal |
 | Tipo de Teste | Funcional |
@@ -104,8 +104,6 @@
 ---
 
 # Conclusão
-
-Os testes demonstraram que ambos os algoritmos funcionam corretamente no simulador de pathfinding.
 
 - **BFS (Breadth-First Search)** apresentou melhor desempenho para encontrar o menor caminho possível.
 - **DFS (Depth-First Search)** encontrou rotas válidas com menor necessidade de armazenamento de nós, porém sem garantia de optimalidade.
