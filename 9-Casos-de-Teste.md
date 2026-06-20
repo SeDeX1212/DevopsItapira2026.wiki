@@ -82,8 +82,7 @@
 | Status | Aprovado |
 | Evidências | Captura de tela da execução do DFS |
 | Observações | O algoritmo encontrou uma rota válida, porém não necessariamente a mais curta |
-<img width="1620" height="1027" alt="image" src="https://github.com/user-attachments/assets/c6e007fa-6076-4a30-86dd-65e83d040ee6" />
-
+![alt](<img width="1637" height="1040" alt="image" src="https://github.com/user-attachments/assets/c1efac42-51b7-4432-ba97-1bf0769498f0" />)
 
 ### Resultado do Teste
 
