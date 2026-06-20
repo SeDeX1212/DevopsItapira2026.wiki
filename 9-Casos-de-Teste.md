@@ -42,6 +42,8 @@
 | Evidências | Captura de tela da execução do BFS |
 | Observações | O algoritmo visitou um maior número de nós antes de encontrar o destino, porém garantiu a menor rota |
 
+![alt](https://github.com/user-attachments/assets/5be14b84-9d71-44d9-9fac-bafecc2bcdca)
+
 ### Resultado do Teste
 
 | Critério Avaliado | Resultado |
